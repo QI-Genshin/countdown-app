@@ -1,0 +1,32 @@
+# Expo
+expo-env.d.ts
+.expo/
+dist/
+web-build/
+
+# Dependencies
+node_modules/
+
+# Native build
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.keystore
+*.mobileprovision
+*.orig.*
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
+
+# APK (will be added explicitly later)
+*.apk
